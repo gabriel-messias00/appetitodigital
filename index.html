@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Gastronômico | Cardápio Completo</title>
+    <style>
+        :root {
+            --primary: #e67e22;
+            --secondary: #2c3e50;
+            --success: #25d366;
+            --bg: #fdfaf6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--bg);
+            color: #333;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .search-container {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        #busca {
+            padding: 12px 20px;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 25px;
+            border: 2px solid #eee;
+            outline: none;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card img { width: 100%; height: 180px; object-fit: cover; }
+
+        .card-content { padding: 15px; text-align: center; }
+
+        .price { color: #27ae60; font-size: 1.4rem; font-weight: bold; margin: 10px 0; }
+
+        .btn-order {
+            display: block;
+            background-color: var(--success);
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer { background: var(--secondary); color: white; text-align: center; padding: 30px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sabores & Prosa - Cardápio Premium</h1>
+        <p>Mais de 20 opções para você escolher</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="busca" placeholder="Busque por prato, ingrediente ou categoria...">
+    </div>
+
+    <main class="menu-grid" id="menu">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Salada">
+            <div class="card-content"><h3>Salada Tropical</h3><p>Leve e fresca.</p><div class="price">R$ 25,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Salada Tropical" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="pizzamaguerita.png" alt="Pizza">
+            <div class="card-content"><h3>Pizza Marguerita</h3><p>Queijo e manjericão.</p><div class="price">R$ 42,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Pizza Marguerita" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="lasanhabolonhesa.png" alt="Lasanha">
+            <div class="card-content"><h3>Lasanha Bolonhesa</h3><p>Carne moída e molho vermelho.</p><div class="price">R$ 38,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Lasanha" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="penneaopesto.png" alt="Penne">
+            <div class="card-content"><h3>Penne ao Pesto</h3><p>Molho verde clássico.</p><div class="price">R$ 32,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Penne Pesto" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card">
+            <img src="burguercarner.png" alt="Burger">
+            <div class="card-content"><h3>Burger Clássico</h3><p>Carne 180g e cheddar.</p><div class="price">R$ 30,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Burger Clássico" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="doublebacon.png" alt="Burger">
+            <div class="card-content"><h3>Double Bacon</h3><p>Duas carnes e muito bacon.</p><div class="price">R$ 45,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Double Bacon" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500" alt="Sushi">
+            <div class="card-content"><h3>Combo Sushi (12un)</h3><p>Salmão e Philadelphia.</p><div class="price">R$ 55,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Combo Sushi" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="carviche de tilápi.png" alt="Ceviche">
+            <div class="card-content"><h3>Ceviche Tilápia</h3><p>Peixe branco e limão.</p><div class="price">R$ 34,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Ceviche" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card">
+            <img src="Costelaassada.png" alt="Costela">
+            <div class="card-content"><h3>Costela Assada</h3><p>Derrete na boca.</p><div class="price">R$ 68,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Costela" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="espetinhomisto.png" alt="Espetinho">
+            <div class="card-content"><h3>Espetinho Misto</h3><p>Carne, frango e pimentão.</p><div class="price">R$ 15,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Espetinho" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=500" alt="Bolo">
+            <div class="card-content"><h3>Bolo Red Velvet</h3><p>Doce e aveludado.</p><div class="price">R$ 18,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Bolo Red Velvet" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="petitgateu.png" alt="Petit Gateau">
+            <div class="card-content"><h3>Petit Gâteau</h3><p>Com sorvete de baunilha.</p><div class="price">R$ 22,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Petit Gateau" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="donutdechocolate.png" alt="Donut">
+            <div class="card-content"><h3>Donut Recheado</h3><p>Chocolate belga.</p><div class="price">R$ 12,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Donut" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="pudimdeleite.png" alt="Pudim">
+            <div class="card-content"><h3>Pudim de Leite</h3><p>Clássico caseiro.</p><div class="price">R$ 10,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Pudim" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card">
+            <img src="sodaitalianademacaverde.png" alt="Drink">
+            <div class="card-content"><h3>Soda Italiana</h3><p>Maçã verde ou morango.</p><div class="price">R$ 14,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Soda" class="btn-order">Pedir</a></div>
+        </div>
+        <div class="card">
+            <img src="suconatural.png" alt="Suco">
+            <div class="card-content"><h3>Suco Natural</h3><p>Laranja ou Abacaxi.</p><div class="price">R$ 9,00</div>
+            <a href="https://wa.me/5500000000000?text=Pedido: Suco" class="btn-order">Pedir</a></div>
+        </div>
+
+        <div class="card"><img src="tacos.png" alt="Taco">
+            <div class="card-content"><h3>Tacos Carne</h3><p>Mexicano raiz.</p><div class="price">R$ 29,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="frangofrito.png" alt="Frango">
+            <div class="card-content"><h3>Frango Frito</h3><p>Crocante por fora.</p><div class="price">R$ 25,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="panquecademel.png" alt="Panqueca">
+            <div class="card-content"><h3>Panqueca Mel</h3><p>Café da manhã.</p><div class="price">R$ 20,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="Picanhacomfarofa.png" alt="Picanha">
+            <div class="card-content"><h3>Picanha Fatiada</h3><p>Acompanha farofa.</p><div class="price">R$ 89,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="risotofunghi.png" alt="Risoto">
+            <div class="card-content"><h3>Risoto Funghi</h3><p>Arroz arbóreo e cogumelos.</p><div class="price">R$ 48,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="hotdogvit.png" alt="Hotdog">
+            <div class="card-content"><h3>Hot Dog VIP</h3><p>Salsicha e purê.</p><div class="price">R$ 18,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+        <div class="card"><img src="cheesecakemorango.png" alt="Cheesecake">
+            <div class="card-content"><h3>Cheesecake Morango</h3><p>Cremoso e doce.</p><div class="price">R$ 24,00</div><a href="#" class="btn-order">Pedir</a></div></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gabriel Messias | Especialista em Cardápios Digitais</p>
+    </footer>
+
+    <script>
+        const inputBusca = document.getElementById('busca');
+        const cards = document.querySelectorAll('.card');
+
+        inputBusca.addEventListener('input', () => {
+            const filtro = inputBusca.value.toLowerCase();
+            cards.forEach(card => {
+                const texto = card.innerText.toLowerCase();
+                card.style.display = texto.includes(filtro) ? "block" : "none";
+            });
+        });
+    </script>
+</body>
+</html>
